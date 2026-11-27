@@ -151,6 +151,21 @@
       "talle": null,
       "cuidadoTitulo": "Cómo cuidarlos"
 },
+    "set-trinis-13433": {
+      "tipo": "aros",
+      "material": "ACERO QUIRÚRGICO",
+      "materialSub": "Acero quirúrgico",
+      "materialEmoji": "✨",
+      "piezas": "2 pares",
+      "hook": "Set Trinis: 2 pares de acero quirúrgico.",
+      "hookSub": "Argollitas Trinis 15 mm y Trinis 16 mm.",
+      "items": [
+            "Argollitas Trinis 15 mm · 1 par",
+            "Argollitas Trinis 16 mm · 1 par"
+      ],
+      "talle": null,
+      "cuidadoTitulo": "Cómo cuidarlos"
+},
     "set-rochi-13290": {
       "tipo": "aros",
       "material": "ACERO QUIRÚRGICO",
